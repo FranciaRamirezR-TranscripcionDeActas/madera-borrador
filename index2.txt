@@ -1,0 +1,254 @@
+<!DOCTYPE html> 
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DecorPalets Cali — Muebles sobre diseño</title>
+  <meta name="description" content="DecorPalets Cali — Diseño, fabricación y personalización de muebles, estructuras y piezas únicas en madera, metal y vidrio.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 60%, #2b2b2b 100%);
+      color: #f5f5f5;
+      overflow-x: hidden;
+    }
+    .text-gold { color: #C7A63D; }
+    .bg-gold { background-color: #C7A63D; }
+    .hover-gold:hover { color: #C7A63D; }
+    .btn-gold {
+      background: linear-gradient(90deg, #C7A63D, #b38f2e);
+      color: #111;
+      font-weight: 700;
+      padding: 0.75rem 1.5rem;
+      border-radius: 9999px;
+      transition: all .3s ease;
+    }
+    .btn-gold:hover {
+      filter: brightness(1.15);
+      transform: translateY(-2px);
+    }
+    [data-animate] {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease-out;
+    }
+    [data-animate].visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    video { border-radius: 1rem; }
+
+    /* 🔥 Estilo especial para el logo sobrepuesto con margen desde la barra superior */
+    .logo-overlay {
+      position: absolute;
+      top: 80px; /* separa el logo de la barra superior */
+      left: 2rem;
+      width: 200px;
+      height: auto;
+      z-index: 50;
+      transition: transform 0.3s ease, filter 0.3s ease;
+    }
+
+    .logo-overlay:hover {
+      transform: scale(1.05);
+      filter: brightness(1.15);
+    }
+
+    @media (min-width: 768px) {
+      .logo-overlay {
+        top: 100px; /* un poco más abajo en pantallas grandes */
+        width: 260px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="fixed top-0 w-full bg-black/70 backdrop-blur-md z-40 shadow-lg">
+    <div class="max-w-7xl mx-auto flex justify-end items-center p-4">
+      <nav class="hidden md:flex gap-6 text-base font-semibold text-gray-300">
+        <a href="#inicio" class="hover-gold">Inicio</a>
+        <a href="#nosotros" class="hover-gold">Nosotros</a>
+        <a href="#diseño" class="hover-gold">Diseño</a>
+        <a href="#fabricantes" class="hover-gold">Por qué nosotros</a>
+        <a href="#productos" class="hover-gold">Colecciones</a>
+        <a href="#proyectos" class="hover-gold">Proyectos</a>
+        <a href="#contacto" class="hover-gold">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="inicio" class="relative min-h-screen flex flex-col justify-center items-center text-center px-6 pt-24 overflow-hidden" data-animate>
+    <!-- Logo sobrepuesto -->
+    <img src="logo_decorpalets.jpeg" alt="Logo DecorPalets" class="logo-overlay rounded-xl shadow-lg">
+    
+    <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover opacity-30">
+      <source src="video1_decorpalets.mp4" type="video/mp4">
+    </video>
+    <div class="relative z-10 max-w-3xl">
+      <h2 class="text-4xl md:text-5xl font-extrabold mb-4">Diseñamos estilo,<br><span class="text-gold">creamos espacios</span></h2>
+      <p class="text-gray-300 mb-6">Transformamos tus ideas en mobiliario de diseño, fusionando madera, metal y vidrio para crear piezas únicas que elevan cada ambiente.</p>
+      <a href="#contacto" class="btn-gold">Contáctanos</a>
+    </div>
+  </section>
+
+  <!-- NOSOTROS -->
+  <section id="nosotros" class="max-w-6xl mx-auto px-6 py-20" data-animate>
+    <h2 class="text-3xl font-bold text-gold mb-4 text-center">Nosotros</h2>
+    <div class="grid md:grid-cols-2 gap-8 items-center">
+      <p class="text-gray-300 leading-relaxed text-lg">En <strong>DecorPalets Cali</strong> somos un equipo apasionado por el diseño, la fabricación y la personalización de mobiliario. Creamos piezas únicas que combinan materiales nobles, estética y funcionalidad.</p>
+      <video autoplay muted loop playsinline class="shadow-lg">
+        <source src="video2_decorpalets.mp4" type="video/mp4">
+      </video>
+    </div>
+  </section>
+
+  <!-- DISEÑO Y FABRICACIÓN -->
+  <section id="diseño" class="max-w-6xl mx-auto px-6 py-20 bg-[#1b1b1b] rounded-2xl shadow-lg" data-animate>
+    <h2 class="text-3xl font-bold text-gold mb-4 text-center">Diseño & Fabricación</h2>
+    <div class="grid md:grid-cols-2 gap-10 items-center">
+      <ul class="space-y-3 text-gray-300 text-lg">
+        <li>🔸 Diseño personalizado según tu espacio y estilo.</li>
+        <li>🔸 Materiales de alta calidad: madera, metal, vidrio templado.</li>
+        <li>🔸 Fabricación artesanal con precisión técnica.</li>
+        <li>🔸 Entrega garantizada y acompañamiento postventa.</li>
+      </ul>
+      <video autoplay muted loop playsinline class="shadow-lg">
+        <source src="video3_decorpalets.mp4" type="video/mp4">
+      </video>
+    </div>
+  </section>
+
+  <!-- POR QUÉ NOSOTROS -->
+  <section id="fabricantes" class="max-w-6xl mx-auto px-6 py-20" data-animate>
+    <h2 class="text-3xl font-bold text-gold mb-4 text-center">¿Por qué comprar con nosotros?</h2>
+    <div class="grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <p class="text-gray-300 leading-relaxed mb-4 text-lg">
+          En <strong>DecorPalets Cali</strong> somos <span class="text-gold font-semibold">fabricantes directos</span>, lo que nos permite ofrecer precios más bajos sin sacrificar calidad. 
+          Diseñamos, construimos y entregamos tus muebles directamente desde nuestro taller, sin intermediarios.
+        </p>
+        <ul class="list-disc pl-5 text-gray-300 space-y-2 text-lg">
+          <li>Fabricación personalizada para cada cliente.</li>
+          <li>Atención directa y asesoría en todo el proceso.</li>
+          <li>Precios justos y materiales de primera calidad.</li>
+          <li>Diseños exclusivos hechos a medida.</li>
+        </ul>
+      </div>
+      <video autoplay muted loop playsinline class="rounded-lg shadow-lg">
+        <source src="video4_decorpalets.mp4" type="video/mp4">
+      </video>
+    </div>
+  </section>
+
+  <!-- COLECCIONES -->
+  <section id="productos" class="max-w-6xl mx-auto px-6 py-20" data-animate>
+    <h2 class="text-3xl font-bold text-gold mb-6 text-center">Colecciones</h2>
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+      <div class="bg-[#222] p-6 rounded-xl shadow-lg hover:scale-[1.03] transition">
+        <h3 class="text-xl font-semibold text-gold mb-2">Mesas y escritorios</h3>
+        <p class="text-gray-300 text-sm">Diseños modernos con acabados naturales y funcionales.</p>
+      </div>
+      <div class="bg-[#222] p-6 rounded-xl shadow-lg hover:scale-[1.03] transition">
+        <h3 class="text-xl font-semibold text-gold mb-2">Cabeceros y hogar</h3>
+        <p class="text-gray-300 text-sm">Muebles cálidos y resistentes que reflejan tu estilo.</p>
+      </div>
+      <div class="bg-[#222] p-6 rounded-xl shadow-lg hover:scale-[1.03] transition">
+        <h3 class="text-xl font-semibold text-gold mb-2">Mobiliario comercial</h3>
+        <p class="text-gray-300 text-sm">Diseños funcionales para tiendas, oficinas y espacios profesionales.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROYECTOS -->
+  <section id="proyectos" class="max-w-6xl mx-auto px-6 py-20 bg-[#1b1b1b] rounded-2xl" data-animate>
+    <h2 class="text-3xl font-bold text-gold mb-6 text-center">Proyectos Realizados</h2>
+    <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-4">
+      <img src="decorpalets1.jpeg" alt="Proyecto 1" class="rounded-lg shadow-md hover:scale-105 transition">
+      <img src="decorpalets2.jpeg" alt="Proyecto 2" class="rounded-lg shadow-md hover:scale-105 transition">
+      <img src="decorpalets3.jpeg" alt="Proyecto 3" class="rounded-lg shadow-md hover:scale-105 transition">
+      <img src="decorpalets4.jpeg" alt="Proyecto 4" class="rounded-lg shadow-md hover:scale-105 transition">
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="max-w-5xl mx-auto px-6 py-20 bg-[#1b1b1b] rounded-2xl shadow-lg" data-animate>
+    <h2 class="text-3xl font-bold text-gold mb-6 text-center">Contáctanos</h2>
+    <form id="contact-form" class="grid gap-4" method="POST" action="<!-- Formspree endpoint aquí -->">
+      <div class="grid sm:grid-cols-2 gap-4">
+        <input name="nombre" required placeholder="Nombre completo *" class="p-3 rounded bg-[#2c2c2c] text-white focus:outline-gold">
+        <input name="celular" required placeholder="Celular *" class="p-3 rounded bg-[#2c2c2c] text-white focus:outline-gold">
+      </div>
+      <div class="grid sm:grid-cols-2 gap-4">
+        <input name="correo" type="email" required placeholder="Correo electrónico *" class="p-3 rounded bg-[#2c2c2c] text-white focus:outline-gold">
+        <input name="departamento" required placeholder="Departamento *" class="p-3 rounded bg-[#2c2c2c] text-white focus:outline-gold">
+      </div>
+      <input name="ciudad" required placeholder="Ciudad *" class="p-3 rounded bg-[#2c2c2c] text-white focus:outline-gold">
+      <textarea name="descripcion" rows="4" placeholder="Describe tu idea o diseño" class="p-3 rounded bg-[#2c2c2c] text-white focus:outline-gold"></textarea>
+      <div class="flex flex-col sm:flex-row gap-4 items-center">
+        <label class="flex items-center gap-2 text-gray-300">
+          <input type="radio" name="atencion" value="cotizacion" required> Solo cotizar
+        </label>
+        <label class="flex items-center gap-2 text-gray-300">
+          <input type="radio" name="atencion" value="visita"> Agendar visita
+        </label>
+      </div>
+      <button type="submit" class="btn-gold mt-4">Enviar solicitud</button>
+    </form>
+    <p id="form-message" class="hidden text-green-400 mt-4 font-semibold">✅ Tu solicitud fue enviada, pronto te contactaremos.</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="text-center py-10 text-gray-400 border-t border-gray-700 mt-10">
+    <p>© 2025 <span class="text-gold font-bold">DecorPalets Cali</span> — Muebles sobre diseño</p>
+    <div class="flex justify-center gap-6 mt-4">
+      <a href="https://wa.me/message/FJSZCX4AZQUOL1" target="_blank" class="hover-gold">WhatsApp</a>
+      <a href="mailto:decorpaletscali@gmail.com" class="hover-gold">Correo</a>
+      <a href="https://www.instagram.com/decorpalets_cali?utm_source=qr&igsh=MXRidWszdnd4OTljag==" target="_blank" class="hover-gold">Instagram</a>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/message/FJSZCX4AZQUOL1" target="_blank" class="fixed bottom-6 right-6 bg-gold p-4 rounded-full shadow-lg hover:scale-110 transition">
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp" class="w-8 h-8">
+  </a>
+
+  <script>
+    // Animaciones al hacer scroll
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.2 });
+    document.querySelectorAll('[data-animate]').forEach(el => observer.observe(el));
+
+    // Formulario con mensaje de éxito y enlace WhatsApp
+    const form = document.getElementById('contact-form');
+    const message = document.getElementById('form-message');
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const formData = new FormData(form);
+      const nombre = formData.get('nombre');
+      const celular = formData.get('celular');
+      try {
+        await fetch(form.action, {
+          method: 'POST',
+          body: formData,
+          headers: { 'Accept': 'application/json' }
+        });
+        form.reset();
+        message.classList.remove('hidden');
+        const waUrl = `https://wa.me/573024606807?text=Hola%20soy%20${encodeURIComponent(nombre)}%20(${encodeURIComponent(celular)})%20y%20acabo%20de%20enviar%20mi%20solicitud%20desde%20la%20web.`;
+        setTimeout(() => window.open(waUrl, '_blank'), 1500);
+      } catch (error) {
+        alert('Hubo un error al enviar el formulario. Intenta nuevamente.');
+      }
+    });
+  </script>
+
+</body>
+</html>
